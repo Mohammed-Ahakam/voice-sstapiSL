@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darija Transcribe - AI-Powered Audio Transcription</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-shapes"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">🎙️</div>
+                <h1>Darija<span class="gradient-text">Transcribe</span></h1>
+            </div>
+            <p class="tagline">AI-Powered Moroccan Darija Transcription</p>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2 class="hero-title">Transform Your <span class="gradient-text">Voice</span> to Text</h2>
+            <p class="hero-subtitle">Upload your Moroccan Darija audio and get instant transcription with mixed French/English support</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">⚡</span>
+                    <h3>Lightning Fast</h3>
+                    <p>Powered by Gemini AI</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🌐</span>
+                    <h3>Multi-Language</h3>
+                    <p>Darija + French/English</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📝</span>
+                    <h3>Smart Output</h3>
+                    <p>Arabic & Latin scripts</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <div class="upload-card" id="uploadCard">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📤</div>
+                    <h3>Drop your audio file here</h3>
+                    <p>or click to browse</p>
+                    <p class="file-info">Supports: MP3, WAV, M4A, MP4, OGG (Max 25MB)</p>
+                    <input type="file" id="fileInput" accept=".mp3,.wav,.m4a,.mp4,.ogg,.webm" hidden>
+                </div>
+
+                <!-- Loading State -->
+                <div class="loading-state" id="loadingState" style="display: none;">
+                    <div class="spinner"></div>
+                    <h3>Transcribing your audio...</h3>
+                    <p>This may take a few moments</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="resultsSection" style="display: none;">
+            <div class="results-card">
+                <div class="results-header">
+                    <h3>📝 Transcription Result</h3>
+                    <div class="file-badge" id="fileBadge"></div>
+                </div>
+                
+                <div class="transcript-box" id="transcriptBox">
+                    <!-- Transcript will appear here -->
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="copyBtn">
+                        <span class="btn-icon">📋</span>
+                        Copy to Clipboard
+                    </button>
+                    <button class="btn btn-secondary" id="downloadBtn">
+                        <span class="btn-icon">💾</span>
+                        Download as TXT
+                    </button>
+                    <button class="btn btn-outline" id="newTranscriptBtn">
+                        <span class="btn-icon">🔄</span>
+                        New Transcription
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Built with ❤️ using Gemini AI</p>
+            <p class="footer-note">Keep your audio files private - all processing happens securely</p>
+        </footer>
+
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
